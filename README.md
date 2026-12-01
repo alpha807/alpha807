@@ -8,7 +8,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mohamed-tarek-770142264)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](www.linkedin.com/in/mohamed-awad-eru)
 [![GitHub](https://img.shields.io/badge/GitHub-alpha807-181717?style=for-the-badge&logo=github)](https://github.com/alpha807)
 
 </div>
